@@ -1,0 +1,24 @@
+<!doctype html><html lang="zh-CN"><meta charset=utf-8><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>给叔叔的新年礼物 · 2027</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#8b180d,#170806 90%);display:grid;place-items:center;min-height:100vh;min-height:100dvh;font-family:"Songti SC",SimSun,serif}main{position:relative;width:min(100vw,56.25vh);width:min(100vw,56.25dvh);aspect-ratio:9/16;overflow:hidden;container-type:inline-size;box-shadow:0 0 100px #0008;background:#100707}
+video,section,article{position:absolute;inset:0;width:100%;height:100%}video{object-fit:contain}section{background:url('cash.jpg') center/cover;transition:.48s ease;z-index:2}section.off{opacity:0;transform:scale(1.09);pointer-events:none;visibility:hidden}button{cursor:pointer;font:inherit;color:inherit;border:none}#box{position:absolute;bottom:0;width:100%;height:28cqw;background:linear-gradient(90deg,#3706087a,transparent 45%,#3706087a),#8b180d;border-top:2px solid #ffd783;box-shadow:0 -7px 24px #28040777;display:grid;place-items:center;padding-top:9cqw;color:#ffe8b2;font-size:4.3cqw;letter-spacing:.12em}
+#box:before{content:'';position:absolute;top:0;width:100%;height:7cqw;background:linear-gradient(#ffe6a7,#c78029 60%,#ffd985);box-shadow:0 3px 8px #36050b77}
+#box b{position:absolute;top:-8cqw;background:linear-gradient(135deg,#fff4be,#eab054 68%,#ffecaa);width:23cqw;height:23cqw;border-radius:50%;border:1cqw double #a65b1d;box-shadow:0 0 0 .8cqw #ffdf90,0 5px 14px #38040088;display:grid;place-items:center;font-size:12cqw;color:#872711;letter-spacing:0;animation:pulse 2s infinite}
+@keyframes pulse{50%{transform:translateY(-3px);filter:brightness(1.1)}}
+article{z-index:3;background:linear-gradient(#24070899,#250609dd),url('cash.jpg') center/cover;display:grid;place-content:center;justify-items:center;color:#ffebc2;backdrop-filter:blur(8px)}[hidden]{display:none!important}
+.card{width:94cqw;background:linear-gradient(125deg,#fff0ce,#fffaf0,#ffeac7);color:#532512;text-align:center;padding:9cqw 2cqw 8cqw;box-shadow:0 12px 45px #18030288,inset 0 0 0 1.6cqw #ffeac9,inset 0 0 0 1.9cqw #c29355;border-radius:3cqw;animation:up .65s both;max-height:148cqw;overflow:auto}
+@keyframes up{from{transform:translateY(15%) scale(.88);opacity:0}}
+small{font:bold 4cqw Georgia;letter-spacing:.24em;color:#986124}h1{font-size:6.6cqw;color:#8b180d;margin:5cqw 0 4cqw}p{font-size:4.7cqw;line-height:1.95;margin:0;letter-spacing:-.025em}footer{margin-top:5cqw;font-size:4.3cqw;color:#8b180d}
+nav{display:flex;gap:5cqw;margin-top:6cqw}nav button,#resume{background:#310904ac;border:1px solid #ffdd9c;border-radius:10em;padding:3cqw 6cqw;font-size:4.2cqw;color:#fff2cf}#resume{position:absolute;top:48%;left:50%;transform:translate(-50%,-50%);white-space:nowrap}
+</style><main><video playsinline webkit-playsinline preload="none" src="gift.mp4"></video><button id="resume" hidden>继续播放</button>
+<section><button id="box" aria-label="打开给叔叔的新年礼物"><b>开</b>给叔叔的新年礼物</button></section>
+<article hidden><div class="card"><small>✦　2027　✦</small><h1>叔叔，新年快乐！</h1><p>祝您2027年生意兴隆，财源广进！<br>大单接到手软，钞票数到手酸！<br>身体健康，万事顺意，年年发大财！<br>谢谢您一直以来对我的关心和照顾！</p><footer>—— 汪怡玮</footer></div><nav><button id="home">回到封面</button><button id="again">再看一遍</button></nav></article></main>
+<script>
+const $=s=>document.querySelector(s),v=$('video'),cover=$('section'),end=$('article'),r=$('#resume');
+function start(){end.hidden=true;cover.classList.add('off');r.hidden=true;v.currentTime=0;v.controls=true;v.play().catch(()=>r.hidden=false)}
+$('#box').onclick=$('#again').onclick=start;
+r.onclick=()=>v.play();v.onplaying=()=>r.hidden=true;
+v.onended=()=>{v.controls=false;r.hidden=true;end.hidden=false};
+v.onerror=()=>{r.textContent='请检查同目录下的 gift.mp4';r.hidden=false};
+$('#home').onclick=()=>{end.hidden=true;cover.classList.remove('off');$('#box').focus()};
+</script></html>
